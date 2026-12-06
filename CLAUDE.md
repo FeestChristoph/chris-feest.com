@@ -28,5 +28,43 @@ Custom domain set by `static/CNAME`.
 
 ## Writing style
 
-- Short declarative sentences. No em-dash asides. No filler adjectives.
-- One sentence per source line in Markdown.
+### Everywhere
+
+- No em-dash asides. Use a period, colon, comma, or parentheses.
+- No "not just X but Y" constructions.
+- No inflated adjectives or transitions ("crucial", "seamlessly", "robust" as filler).
+- No exclamation marks.
+- British spelling (organisation, centre, favour, behaviour, sceptical), the same throughout a page.
+- One sentence per source line in Markdown, blank line between paragraphs.
+- Spell-check before every PR.
+
+### Pages (About, Projects)
+
+- Short declarative sentences. Every word carries information.
+- About is in the third person. Project pages are in the first person.
+
+### Posts
+
+The voice comes from Chris's own posts on diagonalising.com (2023 to 2026).
+Claude drafts in this voice; Chris edits and decides what goes out.
+
+- **Length:** 200 to 1,200 words, usually 600 to 800.
+- **Opening:** a concrete hook in the first paragraph. Something Chris read (linked), a question he was asked, or the question the post answers. No generic scene-setting ("We live in an era of...").
+- **Reframe early:** name the assumption hidden in the obvious question, then argue against it.
+- **Person:** "I" for opinion and experience, "we" for shared analysis, "you" when giving advice.
+- **Rhythm:** mix long sentences with very short ones. A one-line paragraph can carry a verdict, at most two per post.
+- **Tone:** conversational and lightly wry. Sceptical of hype, optimistic at the end. Self-deprecating asides go in parentheses.
+- **Evidence:** every big claim gets a source. Link the outlet, study or report inline. Numbers carry a named source ("according to the EIB").
+- **Analogies:** historical comparisons are welcome when they explain something (the steam engine, earlier tech hype cycles).
+- **Structure:** headings only above about 700 words. Make them short and sentence case, or a question. Lists only in long posts, with bullets written as "Label: sentence."
+- **Closing:** one short line: a verdict, a callback to the opening, or one question to the reader. No summary paragraph.
+- **Titles:** short. Use a pun or coinage when the post names a new idea ("AInobled", "The AIndustrial Foundry"), otherwise keep it plain.
+- **Ration:** "genuinely", "real" and "deep" at most once per post each.
+- **Avoid:** stock lines ("This post takes you on a journey"), claims with no source, and typos.
+- **Never invent:** anecdotes, quotes, numbers or sources. Where a post needs Chris's own experience, leave a `TODO` for him.
+
+### Post workflow
+
+- `hugo new content posts/<slug>.md` creates a draft (`draft: true`).
+- A post stays a draft until Chris approves it. Removing `draft: true` in a merged PR publishes it.
+- Give each post a `summary` (one sentence) and 1 to 3 `tags`.
