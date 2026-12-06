@@ -1,7 +1,6 @@
 ---
 title: Trust, shared
 date: 2026-12-06
-draft: true
 tags: [AI, research management]
 summary: Why I built ai-for-rma.eu as an open, living collection, and what the first feedback taught me about trust.
 ---
@@ -16,7 +15,7 @@ Guidance on AI in research management cannot be a fixed document.
 Tools change every few months, what works in one office fails in the next, and a handbook is out of date by the time it is approved.
 So the guidance has to be tried in practice, corrected when it fails, and shared openly.
 My colleague Sebastian Lobentanzer built this setup for researchers with [aiforscience.eu](https://aiforscience.eu) and [aiforscientists.eu](https://aiforscientists.eu): recipes for handing tasks to AI agents, each with a way to check the result and a record of what went wrong.
-I wanted the same for research offices, and, with some shaky knowledge of git, md files and how a website works, built it myself with Claude.
+I wanted the same for research offices, and, with some shaky knowledge of GitHub, markdown files and how a website works, built it myself with Claude.
 It is a start: seven recipes (most still drafts), six skill briefs, two quick tools, and one recipe from my own team, where an agent drafts a highlight slide for each of about 140 researchers and every researcher confirms their own.
 
 Trust is the hard part, and it works on three levels.
