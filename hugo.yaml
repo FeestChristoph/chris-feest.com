@@ -1,0 +1,84 @@
+baseURL: https://chris-feest.com/
+locale: en-us
+title: Chris Feest
+theme: PaperMod
+
+enableRobotsTXT: true
+buildDrafts: false
+buildFuture: false
+
+pagination:
+  pagerSize: 10
+
+minify:
+  disableXML: true
+  minifyOutput: true
+
+outputs:
+  home: [HTML, RSS, JSON] # JSON feeds the search page
+
+params:
+  env: production
+  title: Chris Feest
+  description: "Personal homepage of Chris Feest." # TODO: one line about you, used by search engines
+  author: Chris Feest
+  defaultTheme: auto
+  ShowReadingTime: true
+  ShowPostNavLinks: true
+  ShowBreadCrumbs: true
+  ShowCodeCopyButtons: true
+  ShowToc: false
+  ShowShareButtons: false
+  disableSpecial1stPost: true
+
+  profileMode:
+    enabled: true
+    title: Chris Feest
+    subtitle: "TODO: one or two sentences on who you are and what you work on."
+    # imageUrl: /images/profile.jpg   # put a photo in static/images/ and uncomment
+    # imageWidth: 160
+    # imageHeight: 160
+    buttons:
+      - name: Posts
+        url: /posts/
+      - name: Projects
+        url: /projects/
+      - name: About
+        url: /about/
+
+  socialIcons:
+    - name: github
+      url: https://github.com/FeestChristoph
+    # TODO: uncomment and fill in the ones you want shown
+    # - name: linkedin
+    #   url: https://www.linkedin.com/in/<your-handle>/
+    # - name: orcid
+    #   url: https://orcid.org/<your-id>
+    # - name: email
+    #   url: mailto:<your-address>
+
+  fuseOpts:
+    keys: [title, permalink, summary, content]
+
+menu:
+  main:
+    - identifier: posts
+      name: Posts
+      url: /posts/
+      weight: 10
+    - identifier: projects
+      name: Projects
+      url: /projects/
+      weight: 20
+    - identifier: about
+      name: About
+      url: /about/
+      weight: 30
+    - identifier: tags
+      name: Tags
+      url: /tags/
+      weight: 40
+    - identifier: search
+      name: Search
+      url: /search/
+      weight: 50

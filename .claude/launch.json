@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "hugo",
+      "runtimeExecutable": "/Users/christoph.feest/.local/bin/hugo",
+      "runtimeArgs": ["server", "-D", "--source", "/Users/christoph.feest/Projects/chris-feest.com", "--port", "1313"],
+      "port": 1313
+    }
+  ]
+}
