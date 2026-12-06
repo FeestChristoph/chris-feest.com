@@ -2,4 +2,4 @@
 title: Projects
 ---
 
-Things I build and run.
+Things I build, run and advise.

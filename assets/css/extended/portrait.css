@@ -1,0 +1,27 @@
+.portrait {
+  display: block;
+  width: 220px;
+  height: 220px;
+  margin: 0.5rem auto 2rem;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 0 0 4px var(--theme), 0 0 0 6px var(--border), 0 12px 32px rgba(0, 0, 0, 0.18);
+}
+
+.portrait-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 4rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: var(--theme);
+  background: linear-gradient(135deg, #3b6fd8, #7a4fd6);
+}
+
+@media (max-width: 600px) {
+  .portrait {
+    width: 160px;
+    height: 160px;
+  }
+}

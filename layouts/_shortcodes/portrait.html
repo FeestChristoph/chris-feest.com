@@ -1,0 +1,8 @@
+{{- /* Round portrait. Put a photo at assets/images/portrait.jpg; it is cropped square and resized here. */ -}}
+{{- $alt := .Get "alt" | default "Portrait of Chris Feest" -}}
+{{- with resources.GetMatch "images/portrait.*" -}}
+  {{- $img := .Fill "640x640 Center webp q85" -}}
+  <img class="portrait" src="{{ $img.RelPermalink }}" width="320" height="320" alt="{{ $alt }}">
+{{- else -}}
+  <div class="portrait portrait-placeholder" role="img" aria-label="{{ $alt }}">CF</div>
+{{- end -}}
