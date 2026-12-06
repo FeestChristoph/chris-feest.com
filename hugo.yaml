@@ -20,7 +20,7 @@ outputs:
 params:
   env: production
   title: Chris Feest
-  description: "Personal homepage of Chris Feest." # TODO: one line about you, used by search engines
+  description: "Chris Feest, managing director of Helmholtz AI and the Institute of AI for Health at Helmholtz Munich."
   author: Chris Feest
   defaultTheme: auto
   ShowReadingTime: true
@@ -34,7 +34,7 @@ params:
   profileMode:
     enabled: true
     title: Chris Feest
-    subtitle: "TODO: one or two sentences on who you are and what you work on."
+    subtitle: "Managing director of Helmholtz AI and the Institute of AI for Health at Helmholtz Munich."
     # imageUrl: /images/profile.jpg   # put a photo in static/images/ and uncomment
     # imageWidth: 160
     # imageHeight: 160
@@ -47,15 +47,10 @@ params:
         url: /about/
 
   socialIcons:
+    - name: linkedin
+      url: https://www.linkedin.com/in/christoph-feest-ai/
     - name: github
       url: https://github.com/FeestChristoph
-    # TODO: uncomment and fill in the ones you want shown
-    # - name: linkedin
-    #   url: https://www.linkedin.com/in/<your-handle>/
-    # - name: orcid
-    #   url: https://orcid.org/<your-id>
-    # - name: email
-    #   url: mailto:<your-address>
 
   fuseOpts:
     keys: [title, permalink, summary, content]

@@ -6,4 +6,4 @@ summary: Quick tools, recipes and skill briefs for giving research management an
 
 [ai-for-rma.eu](https://ai-for-rma.eu) collects quick tools, recipes and skill briefs for research management and administration.
 
-TODO: a few sentences on why you started it and who it is for.
+It is written for pre-award and grants offices, post-award and finance, strategy and reporting, ethics, data protection and legal.
