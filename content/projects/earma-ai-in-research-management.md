@@ -1,5 +1,5 @@
 ---
-title: EARMA AI in Research Management
+title: EARMA's Thematic Group AI in Research Management
 date: 2026-12-06
 summary: Core group member of the EARMA thematic group on AI in research management.
 ---

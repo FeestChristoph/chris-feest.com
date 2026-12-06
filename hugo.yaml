@@ -20,7 +20,7 @@ outputs:
 params:
   env: production
   title: Chris Feest
-  description: "Chris Feest, managing director of Helmholtz AI and the Institute of AI for Health at Helmholtz Munich."
+  description: "Chris Feest, democratising access to AI in science and management."
   author: Chris Feest
   defaultTheme: auto
   ShowReadingTime: true

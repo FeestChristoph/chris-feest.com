@@ -1,5 +1,5 @@
 ---
-title: AI for RMA
+title: AI-for-RMA.eu
 date: 2026-12-06
 summary: Quick tools, recipes and skill briefs for giving research management and administration tasks to agents.
 ---
