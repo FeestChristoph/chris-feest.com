@@ -1,4 +1,4 @@
-.portrait {
+.post-content .portrait {
   display: block;
   width: 220px;
   height: 220px;
@@ -8,7 +8,7 @@
   box-shadow: 0 0 0 4px var(--theme), 0 0 0 6px var(--border), 0 12px 32px rgba(0, 0, 0, 0.18);
 }
 
-.portrait-placeholder {
+.post-content .portrait-placeholder {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -20,7 +20,7 @@
 }
 
 @media (max-width: 600px) {
-  .portrait {
+  .post-content .portrait {
     width: 160px;
     height: 160px;
   }
