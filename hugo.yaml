@@ -34,7 +34,7 @@ params:
   profileMode:
     enabled: true
     title: Chris Feest
-    subtitle: "Managing director of Helmholtz AI and the Institute of AI for Health at Helmholtz Munich."
+    subtitle: "Democratising access to AI in science and management."
     # imageUrl: /images/profile.jpg   # put a photo in static/images/ and uncomment
     # imageWidth: 160
     # imageHeight: 160
