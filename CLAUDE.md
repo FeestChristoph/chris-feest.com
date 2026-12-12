@@ -23,7 +23,9 @@ Custom domain set by `static/CNAME`.
 
 - Changes go through PRs to `main`. A push to `main` deploys the live site.
 - The workflow builds every PR, so a broken build shows before merge.
-- Keep the Hugo version in the workflow equal to the local one.
+- `main` is protected by the "Protect main" ruleset: changes only through PRs, the `build` check must pass, no force pushes.
+- Keep the Hugo version in both workflows (`deploy.yaml`, `links.yaml`) equal to the local one.
+- `links.yaml` checks outside links weekly and after merges. Fix or replace a broken link in a PR.
 - Placeholders are marked `TODO`; search for them before calling the site finished.
 
 ## Writing style
