@@ -1,7 +1,6 @@
 ---
 title: Bottlenecks, shifted
 date: 2026-12-11
-draft: true
 tags: [AI, research management]
 summary: An agent cut a week of work on highlight slides to two days, and moved the work from doing the task to planning and reviewing it.
 ---
@@ -64,3 +63,4 @@ Before you speed up one step, [map the whole process](https://ai-for-rma.eu/reci
 - **Expectations of my team:** with the right tools, my team and colleagues can do much more, and at a higher quality. How should that change what I expect of them? It starts with choosing the right work for AI, and with encouraging, incentivising and recognising what everyone does with it.
 
 Two days instead of five, and both of them needed an expert.
+Maybe we can become what we aspired to be and do in the first place.
