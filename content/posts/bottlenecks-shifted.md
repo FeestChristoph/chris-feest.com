@@ -60,7 +60,7 @@ Before you speed up one step, [map the whole process](https://ai-for-rma.eu/reci
 
 - **Training junior staff:** juniors used to learn the conventions of each field by doing the legwork that has now gone. How do they build the judgement they need to review? They could review a sample and compare their verdicts with a senior colleague's, join the prototyping where the edge cases surface, or do one round by hand each year. Training is investing.
 - **Review fatigue:** does attention hold at slide 90 of 100, or do reviewers start to wave things through? Do human and agentic biases compound? Will we drown in shiny output no one is capable or willing to review?
-- **Expectations of my team:** with the right tools, my team and colleagues can do much more, and at a higher quality. How should that change what I expect of them? It starts with choosing the right work for AI, and with encouraging, incentivising and recognising what everyone does with it.
+- **Expectations of my team:** with the right tools, my team and colleagues can do much more, and at a higher quality. How should that change what I expect of them? It starts with choosing the right work for AI, and with encouraging, incentivising and [recognising](/posts/credit-given/) what everyone does with it.
 
 Two days instead of five, and both of them needed an expert.
 Maybe we can become what we aspired to be and do in the first place.
