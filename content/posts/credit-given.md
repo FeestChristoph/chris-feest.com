@@ -1,7 +1,6 @@
 ---
 title: Credit, given
-date: 2026-12-11
-draft: true
+date: 2026-12-13
 tags: [AI, research management, change management]
 summary: Recognition is the part of AI change management that leaders most often skip. A small rule on ai-for-rma.eu and a town hall before Christmas show what it can look like.
 ---
@@ -12,9 +11,9 @@ The skill brief lists his tool as the original, and the text that people hand to
 This now works the same way for every contribution.
 You decide whether you are named.
 If you are, the pages name you and link your own work at the top.
-It wasn't implemented before and that was a huge missed opportunity.
+If you are not, that is totally fine, and your contribution can remain anonymous.
 
-It touches a bigger problem.
+That credit and personal visibility wasn't implemented as an option before was a huge missed opportunity, because it touches a bigger problem.
 After the launch, a colleague pointed me to the culture around AI in many institutions.
 Where leadership sees AI as a way to re-engineer work streams and cut staff, people worry about their jobs.
 They use AI reluctantly or not at all, and the processes stay as they are.
@@ -34,8 +33,8 @@ And leaders should say, in public and in detail, how AI is changing their own wo
 That makes the change credible and tangible.
 If leaders do not use AI themselves, it becomes much harder for everyone else to start.
 
-I am fortunate that my scientific director Fabian Theis is most supportive of AI in research management, sharing his uses and making sure that everyone has the tools to build and experiment.
-We are trying to shine a light on AI in research management at the [Computational Health Center](https://www.helmholtz-munich.de/en/computational-health-center) at Helmholtz Munich.
+I am fortunate that my scientific director [Fabian Theis](https://www.linkedin.com/in/fabian-theis-4b4b10173/) is most supportive of AI in research management by sharing his uses, making sure that everyone has the tools to build and experiment, and asking for updates frequently.
+Soon, we are trying to shine a light on AI in research management at the [Computational Health Center](https://www.helmholtz-munich.de/en/computational-health-center) at Helmholtz Munich.
 Our quarterly town hall usually brings research highlights and updates from administration.
 The upcoming edition just before the Christmas holidays will also present research managers and administrators who have started using AI in their own workflows.
 It gives them visibility, it invites others to follow, and it shows that the work has the explicit backing of the department's scientific leadership.
