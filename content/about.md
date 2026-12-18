@@ -11,7 +11,7 @@ Chris is managing director of [Helmholtz AI](https://www.helmholtz.ai) and the I
 He trained as a physicist, did a PhD in immunology at Cancer Research UK and is also a certified mediator.
 He then worked in tech transfer (Imperial College) and regenerative medicine (BIH/Charité and RESTORE).
 
-Chris sits on the [Strategic Advisory Board](https://raise4science.eu/document/strategic-advisory-board-engagement-plan/) of SCIANCE, the CSA for [RAISE](https://raise4science.eu/), the Resource for AI Science in Europe.
+Chris sits on the [Strategic Advisory Board](https://raise4science.eu/community/#sab) of SCIANCE, the CSA for [RAISE](https://raise4science.eu/), the Resource for AI Science in Europe.
 
 He is a core member of [EARMA's](https://earma.org) [thematic group on AI in research management](https://earma.org/thematic-group/ai-in-research-management/).
 
