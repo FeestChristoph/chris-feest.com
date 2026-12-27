@@ -55,7 +55,7 @@ That lifted my spirits.
 We are often trapped in discussions about the difficulties of the technology and forget its opportunities.
 I do not want to wave the difficulties away.
 We have all seen poorly implemented sandboxes, the [intrusion at Hugging Face](https://huggingface.co/blog/security-incident-july-2026) in July, and a rising rate of cyber attacks, all made easier by increasingly capable models.
-TODO: a source for the rising rate of cyber attacks (a report or article to link), or drop the claim.
+According to [Our World in Data](https://ourworldindata.org/cyberattacks), the number of vulnerabilities published each month roughly quadrupled between January and November, and cyber incidents reported to the UK's data protection regulator rose by about two thirds from the first quarter to the third.
 At the same time, those capabilities are now in a position to change, accelerate and improve how we work, in management and administration as much as anywhere.
 
 ## Building it myself
