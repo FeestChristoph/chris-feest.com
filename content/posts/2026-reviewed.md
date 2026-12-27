@@ -24,7 +24,7 @@ There is a clear need for an offer that is not hierarchical: interested people d
 The spectrum of adoption is vast, from colleagues who hesitate to use anything at all, even the tools the organisation provides, to those eager to experiment and push.
 And it brought me personal joy that, through my connections and approaches, I could help a few people see further than before and try something new.
 
-That workshop led to the founding of the AI Guild at Helmholtz Munich, and to a second workshop in the second half of the year.
+That workshop led to the founding of the AI Guild at Helmholtz Munich (now a [recipe on AI for RMA](https://ai-for-rma.eu/recipes/01-learn-from-peers/) for anyone who wants to start one), and to a second workshop in the second half of the year.
 Since then the guild has met monthly to exchange use cases, learn from each other and, of course, talk through the pain points.
 I think we have created some important momentum, and helping to organise it has been one of the most rewarding parts of my year.
 
@@ -76,4 +76,4 @@ For my own work with AI, and for how that work is changing, 2026 has been a pivo
 It has also been gratifying to be appointed to the [Strategic Advisory Board](https://raise4science.eu/community/#sab) of SCIANCE and to the [core group](/projects/earma-ai-in-research-management/) of EARMA's thematic group on AI in research management.
 There I can contribute and, most importantly, work with more wonderful people.
 
-If we stay curious and start building, AI can reach its full potential and give us more of the human interactions that are why we do these jobs in the first place.
+Stay curious, start building, and spend what we gain on people.
