@@ -58,6 +58,14 @@ We have all seen poorly implemented sandboxes, the [intrusion at Hugging Face](h
 According to [Our World in Data](https://ourworldindata.org/cyberattacks), the number of vulnerabilities published each month roughly quadrupled between January and November, and cyber incidents reported to the UK's data protection regulator rose by about two thirds from the first quarter to the third.
 At the same time, those capabilities are now in a position to change, accelerate and improve how we work, in management and administration as much as anywhere.
 
+## What is at stake
+
+One essay this year summed up for me much of what is happening in politics and policy: [Europe 2031](https://europe2031.ai/), a scenario by Daan Juijn and colleagues.
+It imagines five years of Europe sliding into irrelevance on AI.
+Sovereignty turns out to be easier to announce than to build, the race for frontier models runs elsewhere, and institutions that are not geared for rapid change still have to adapt, because the technology keeps moving.
+The hard question it raises is how to find meaningful responses under those conditions.
+Its 2034 epilogue offers one answer, by describing how the slide could have been prevented.
+
 ## Building it myself
 
 I have always tried new models and pushed my team to implement AI solutions: to be curious and see how these tools can improve what we deliver and how we work.
