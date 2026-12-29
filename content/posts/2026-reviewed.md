@@ -6,18 +6,19 @@ tags: [AI, research management]
 summary: Three things that made 2026 a pivotal year for my work with AI in research management. A grassroots guild, better models and building things myself.
 ---
 
-In January, more than 60 people came to an introductory workshop on AI that nobody had to attend.
-Some even came from outside our own Helmholtz Centre.
-That turnout set the tone for my year.
+In January, more than 50 people came to an introductory workshop on AI that nobody had to attend.
+Some even joined from other Helmholtz Centres.
+That turnout, the interest and the obvious need set the tone for much of my year.
 
-A year in AI is easy to tell as a list of model releases.
-Looking back, mine was more about people: who turned up, who shared, who trusted the tools enough to try them, and who simply got on with it.
-Here are three moments that made 2026 a pivotal year for my own work with AI.
+A year in AI could be told as a list of model releases (and what a leap it was from Q1 to Q3).
+Looking back, mine was more about people: who turned up, who shared, who trusted the tools enough to try them, and who simply built stuff.
+And it was about the new connections that ensued, the perspectives offered and opportunities seized.
+Let me share my three moments that made 2026 a pivotal year for my own work with AI.
 
 ## Literacy from the ground up
 
-The year started with a push to raise awareness of AI among management and administration staff, and to give them ways to build their literacy.
-I teamed up with a colleague from personnel development, and we brought in an excellent outside trainer for an introductory workshop with a few interactive elements (it is also where [Advantage, declined](/posts/advantage-declined/) begins).
+The year started with a push to raise awareness of AI among management and administration staff, and to give them ways to build their literacy, including AI's opportunities and risks.
+I teamed up with a colleague from personnel development, and we brought in [Hiwa Målen](https://slate.uib.no/news/research-and-innovation-manager-ai-learn), an esteemed colleague from Norway, who is an excellent outside trainer, for an introductory workshop with a few interactive elements (it is also where [Advantage, declined](/posts/advantage-declined/) begins).
 
 Three things stayed with me.
 There is a clear need for an offer that is not hierarchical: interested people doing it for interested people.
@@ -26,17 +27,20 @@ And it brought me personal joy that, through my connections and approaches, I co
 
 That workshop led to the founding of the AI Guild at Helmholtz Munich (now a [recipe on AI for RMA](https://ai-for-rma.eu/recipes/01-learn-from-peers/) for anyone who wants to start one), and to a second workshop in the second half of the year.
 Since then the guild has met monthly to exchange use cases, learn from each other and, of course, talk through the pain points.
-I think we have created some important momentum, and helping to organise it has been one of the most rewarding parts of my year.
+Peer learning at its best.
+In 2026 we looked at over 25 use cases across departments, exchanged on pain points and made community needs visible.
+I think we have created important momentum, and helping to organise it has been one of the most rewarding parts of my year.
 
 ## Better models, open doors
 
 Around the end of the second quarter, two things came together.
 We got Anthropic's Claude on an enterprise licence for many people at our centre.
-And, as I perceived it, the models made a jump: far fewer hallucinations, much better understanding of context, and agents that could work through research tasks with much more autonomy.
+And, as I perceived it, the models had made a jump: far fewer hallucinations, much better understanding of context, and agents that could work through research tasks with much more autonomy.
 
 That very practically opened the door to rethinking workflows and processes.
-It only worked because three conditions were in place.
-The tools were available, people trusted them, and we could build on the momentum and curiosity that had started in the first quarter.
+That only works when three conditions are in place.
+The tools are available, people trust them, and there is support from management to experiment and build.
+For me, thankfully, they come together, and conversations with colleagues across Europe tell me that is rarer than one might think.
 
 ## Building it myself
 
