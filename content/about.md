@@ -16,6 +16,7 @@ Chris sits on the [Strategic Advisory Board](https://raise4science.eu/community/
 He is a core member of [EARMA's](https://earma.org) [thematic group on AI in research management](https://earma.org/thematic-group/ai-in-research-management/).
 
 He co-owns and manages [Diagonalising Ventures GmbH](https://diagonalising.com), an investment and consulting company.
+Through Diagonalising Ventures, he also gives talks and workshops, and advises research organisations on AI in research management ([details](/advisory/)).
 
 In his free time, he likes running, tennis, hiking and a glass of wine with his pizza.
 
