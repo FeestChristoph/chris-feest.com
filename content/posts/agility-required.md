@@ -1,7 +1,6 @@
 ---
 title: Agility, required
 date: 2026-12-30
-draft: true
 tags: [AI, policy]
 summary: The second half of my look back at 2026. What a trip to Montréal, the RAISE community and a scenario essay showed me about keeping institutions viable when change is fast and profound.
 ---
